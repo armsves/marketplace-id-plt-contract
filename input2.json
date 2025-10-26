@@ -1,0 +1,7 @@
+{
+  "name": "Sample Product",
+  "description": "This is a sample product for testing",
+  "price": "1000000",
+  "image_url": "https://example.com/product-image.jpg",
+  "owner": "3AgSZpr4NtajbF61Y5HsMnxddHdrNjVgsQuGsDNpGds9qB1zvn"
+}
